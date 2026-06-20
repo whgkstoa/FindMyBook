@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMyBook</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for modern icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <header class="header">
+        <h1>FindMyBook</h1>
+        <p>도서관 책장 위치를 한 번에 직관적으로 확인하세요.</p>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <form id="search-form" class="search-form">
+                <div class="input-group">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="도서명 또는 저자를 입력하세요" autocomplete="off" />
+                    <button type="submit" class="search-button">검색</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="results-section" class="results-section">
+            <div id="results-header" class="results-header hidden">
+                <h2>검색 결과 <span id="result-count">0</span>건</h2>
+            </div>
+            <div id="results-list" class="results-list">
+                <!-- Cards will be injected here by app.js -->
+                <div class="empty-state">
+                    <i class="ph ph-books" style="font-size: 48px; color: #cbd5e1; margin-bottom: 16px;"></i>
+                    <p>찾고 싶은 도서명이나 저자를 검색해보세요.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
